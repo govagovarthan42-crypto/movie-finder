@@ -62,6 +62,7 @@ async function searchMovie() {
         <div class="card-content">
           <h3>${show.name}</h3>
           <p>📅 ${year}</p>
+          <p>⭐ ${show.rating.average || "N/A"}</p>
         </div>
       `;
 
